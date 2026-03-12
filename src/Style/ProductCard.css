@@ -1,0 +1,234 @@
+/* PrimeStyle.css */
+
+/* body {
+  background-color: #0f1111;
+  color: #fff;
+  margin: 0;
+  font-family: "Helvetica Neue", sans-serif;
+} */
+
+/* --------------------------------------- */
+.prime-scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.scroll-arrow {
+  position: absolute;
+  top: 35%;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+
+.scroll-arrow:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.scroll-arrow.left {
+  left: -10px;
+}
+
+.scroll-arrow.right {
+  right: -10px;
+}
+
+.scroll-card {
+  min-width: 120px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.scroll-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.scroll-card:hover {
+  transform: scale(1.05);
+}
+
+/* --------------------------------------- */
+.prime-container {
+  padding: 40px;
+}
+
+.prime-hero {
+  display: flex;
+  flex-wrap: inherit;
+  justify-content: space-between;
+  gap: 40px;
+  flex-direction: row-reverse;
+}
+
+.prime-left {
+  flex: 1 1 500px;
+}
+
+.prime-right {
+  flex: 1 1 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prime-description {
+  font-size: 16px;
+  margin: 15px 0;
+  color: #cccccc;
+}
+
+.prime-tags {
+  margin-bottom: 20px;
+}
+
+.tag {
+  display: inline-block;
+  background: #2a2a2a;
+  color: #ccc;
+  padding: 6px 10px;
+  margin: 5px 5px 0 0;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.prime-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.prime-btn {
+  background: #232f3e;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.prime-btn:hover {
+  background: #37475a;
+}
+
+.prime-watch {
+  background-color: #232f3e;
+  
+}
+
+.prime-rent {
+  background-color: #232f3e;
+}
+
+.prime-icon {
+  background: #2a2a2a;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.prime-trailer,
+.prime-image {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.prime-related {
+  margin-top: 60px;
+}
+
+/* .prime-scroll {
+  display: flex;
+  overflow-x: auto  ;
+  gap: 16px;
+  margin-top: 10px;
+  padding-bottom: 10px;
+} */
+
+.scroll-card {
+  flex: 0 0 auto;
+  width: 150px;
+  text-align: center;
+  color: #ccc;
+}
+
+.scroll-card img {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.scroll-card p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.prime-title {
+  color: white;
+  text-align: left;
+}
+
+
+@media (max-width: 767px) {
+  .prime-hero {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    justify-content: space-between;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .prime-title {
+    font-size: 1.5rem;
+  } 
+}
+
+.prime-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+  padding: 10px 0;
+  margin-top: 10px;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* Internet Explorer 10+ */
+}
+
+.prime-scroll::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Edge */
+}
+
+
+@media (max-width: 768px) {
+  .prime-related-h2 {
+    font-size: 1rem;
+  }
+}
+
+.prime-image {
+  width: 100%;
+  /* max-width: 500px; */
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.prime-image:hover {
+  transform: scale(1.09);
+  cursor: zoom-in;
+}

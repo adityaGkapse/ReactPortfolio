@@ -1,0 +1,108 @@
+/* Landing.css */
+.signup-container {
+    width: 30%;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.signup-container h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    color: black;
+}
+
+.signup-container p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.signup-form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.signup-button {
+    padding: 12px;
+    background-color: #1a1e3f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.signup-button:hover {
+    background-color: #0f1233;
+}
+
+.login-link {
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.login-link a {
+    color: #1a1e3f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.divider {
+    position: relative;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #ccc;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.divider span {
+    background: #fff;
+    padding: 0 10px;
+    color: #777;
+    font-size: 12px;
+}
+
+.terms-text {
+    font-size: 11px;
+    color: #888;
+    margin-top: 20px;
+}
+
+.terms-text a {
+    color: #1a1e3f;
+    text-decoration: underline;
+}
+
+.GoogleLogin {
+    justify-items: center;
+}
